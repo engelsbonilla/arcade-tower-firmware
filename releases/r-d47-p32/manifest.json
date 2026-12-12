@@ -1,0 +1,17 @@
+{
+  "release": "r-d47-p32",
+  "date": "2026-12-12",
+  "notes": "New amp and vertical LED strips",
+  "dial": {
+    "version": 47,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d47-p32/dial.bin",
+    "size": 1839696,
+    "sha256": "41dd7b6d96feafbc8b67b7531b5caba5d6f5cddc17bf31d1c88a5af5696f205f"
+  },
+  "leds": {
+    "version": 32,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d47-p32/leds.bin",
+    "size": 2575696,
+    "sha256": "887b8c0aa0e35e8084a557384a6f5ff4498ac3df7cab2fba5a19978803156ebf"
+  }
+}

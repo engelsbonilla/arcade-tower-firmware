@@ -1,17 +1,17 @@
 {
-  "release": "r-d46-p31",
-  "date": "2026-11-04",
-  "notes": "Starfall, high scores, voice lines and stability fixes",
+  "release": "r-d47-p32",
+  "date": "2026-12-12",
+  "notes": "New amp and vertical LED strips",
   "dial": {
-    "version": 46,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d46-p31/dial.bin",
-    "size": 1839360,
-    "sha256": "d112e1e0025b5db4c2af9e5a27f7bcfbdd3faf6f1600053e70c36a69e0e3db76"
+    "version": 47,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d47-p32/dial.bin",
+    "size": 1839696,
+    "sha256": "41dd7b6d96feafbc8b67b7531b5caba5d6f5cddc17bf31d1c88a5af5696f205f"
   },
   "leds": {
-    "version": 31,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d46-p31/leds.bin",
-    "size": 2575600,
-    "sha256": "eff2789a1608c777423740e5c2d084c7a58e842039dacaf2d0c5d4b5bd27183b"
+    "version": 32,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d47-p32/leds.bin",
+    "size": 2575696,
+    "sha256": "887b8c0aa0e35e8084a557384a6f5ff4498ac3df7cab2fba5a19978803156ebf"
   }
 }
