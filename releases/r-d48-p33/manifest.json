@@ -1,0 +1,17 @@
+{
+  "release": "r-d48-p33",
+  "date": "2026-12-12",
+  "notes": "Tap the screen to play",
+  "dial": {
+    "version": 48,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d48-p33/dial.bin",
+    "size": 1839920,
+    "sha256": "be87d036d253e5a3b912fb38319ccd15fb30ebb6bba8794a0fa4814a07715201"
+  },
+  "leds": {
+    "version": 33,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d48-p33/leds.bin",
+    "size": 2575696,
+    "sha256": "1bcc47b0bf3624525bea43252eca9c84905f0963cf76c79a66a9d8a2a8ae48b6"
+  }
+}
