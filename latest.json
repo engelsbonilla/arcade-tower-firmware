@@ -1,17 +1,17 @@
 {
-  "release": "r-d51-p36",
+  "release": "r-d52-p37",
   "date": "2026-12-12",
-  "notes": "Screen straightened the right way",
+  "notes": "Screen angle fine-tuned",
   "dial": {
-    "version": 51,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d51-p36/dial.bin",
+    "version": 52,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d52-p37/dial.bin",
     "size": 1850912,
-    "sha256": "54216a86ccb8f32437587ec4287eb1954c02f20b7293d14af047daa3bb54ffb2"
+    "sha256": "a0362d83927d77d709b75080d28a09ab84e5b0193ad3f8fdbfea2319cdb63bea"
   },
   "leds": {
-    "version": 36,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d51-p36/leds.bin",
+    "version": 37,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d52-p37/leds.bin",
     "size": 2575696,
-    "sha256": "992e3602d6bb587041561119f861519cf122020581448aa3b4a86424572f2621"
+    "sha256": "d418700a94d96f95a102be3b2c01b2dfbb59bbc8b30b38f45407cc90c9371048"
   }
 }
