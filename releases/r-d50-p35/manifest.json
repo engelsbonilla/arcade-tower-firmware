@@ -1,0 +1,17 @@
+{
+  "release": "r-d50-p35",
+  "date": "2026-12-12",
+  "notes": "Screen turned 8 degrees to sit straight",
+  "dial": {
+    "version": 50,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d50-p35/dial.bin",
+    "size": 1850912,
+    "sha256": "f1fec4bfbe97a603b6c37b8bcb00f27c9a3a783247b896b34218323806158382"
+  },
+  "leds": {
+    "version": 35,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d50-p35/leds.bin",
+    "size": 2575696,
+    "sha256": "f93cd1486cbfdc0f6b5762b65b24e1604ecfb8d331138884882fd9b2ad5dc82a"
+  }
+}

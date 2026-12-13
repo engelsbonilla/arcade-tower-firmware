@@ -1,17 +1,17 @@
 {
-  "release": "r-d49-p34",
+  "release": "r-d50-p35",
   "date": "2026-12-12",
-  "notes": "Tap to select, Choose a game screen, menu after Wi-Fi",
+  "notes": "Screen turned 8 degrees to sit straight",
   "dial": {
-    "version": 49,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d49-p34/dial.bin",
-    "size": 1841344,
-    "sha256": "cd366d6859b8a80c06bc3b0dffa5dc41733d0412c3b3ef45271daf244860a4bd"
+    "version": 50,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d50-p35/dial.bin",
+    "size": 1850912,
+    "sha256": "f1fec4bfbe97a603b6c37b8bcb00f27c9a3a783247b896b34218323806158382"
   },
   "leds": {
-    "version": 34,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d49-p34/leds.bin",
+    "version": 35,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d50-p35/leds.bin",
     "size": 2575696,
-    "sha256": "0a3d1669197d0aad882ab494caabc388ce8e4b4aa6bf432b33256e2d596b7023"
+    "sha256": "f93cd1486cbfdc0f6b5762b65b24e1604ecfb8d331138884882fd9b2ad5dc82a"
   }
 }
