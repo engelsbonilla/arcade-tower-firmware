@@ -1,0 +1,17 @@
+{
+  "release": "r-d56-p41",
+  "date": "2026-12-17",
+  "notes": "New game: Hopper. Hop the frog across two roads and two rivers into the four nests.",
+  "dial146": {
+    "version": 56,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d56-p41/dial146.bin",
+    "size": 1931536,
+    "sha256": "4f7ef7f86283ecf8455f81cdd8a1a910cee2b05fe25600ea98b3d1c140f7124b"
+  },
+  "leds": {
+    "version": 41,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d56-p41/leds.bin",
+    "size": 3067408,
+    "sha256": "67b9d84dbefd3d5e28574f0a2506139822233a79ce8289a39f815c9f161fe92c"
+  }
+}
