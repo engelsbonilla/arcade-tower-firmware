@@ -1,0 +1,17 @@
+{
+  "release": "r-d57-p42",
+  "date": "2026-12-17",
+  "notes": "Hopper: easier to see the frog, more room on the roads. Brighter tower and knob lights.",
+  "dial146": {
+    "version": 57,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d57-p42/dial146.bin",
+    "size": 1931520,
+    "sha256": "c4ecc5ab2a779fd55fe724d98a15ea81a1e3ee75db2b90a9f9e04e53bcb99757"
+  },
+  "leds": {
+    "version": 42,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d57-p42/leds.bin",
+    "size": 3067456,
+    "sha256": "f55daaae247a44466edb8b8c050815f41ad209aa0d855d6f6c006c2d8a084488"
+  }
+}
