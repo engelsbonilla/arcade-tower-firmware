@@ -1,17 +1,17 @@
 {
-  "release": "r-d53-p38",
-  "date": "2026-12-12",
-  "notes": "Screen angle fine-tuned again",
-  "dial": {
-    "version": 53,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d53-p38/dial.bin",
-    "size": 1850912,
-    "sha256": "f4466b2001efd5ee5f01bc9e0637757717a9b70bbe236bc4e2d479a356cef4a0"
+  "release": "r-d54-p39",
+  "date": "2026-12-17",
+  "notes": "Panel updates now come straight from the dial by radio (no more panel Wi-Fi drops). Vault has five different stages. First release for the 1.46-inch dial.",
+  "dial146": {
+    "version": 54,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d54-p39/dial146.bin",
+    "size": 1902032,
+    "sha256": "1250bb15a194f0aff032ae34f863d3fcd90156bf0ab80b244ef48ac86b327401"
   },
   "leds": {
-    "version": 38,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d53-p38/leds.bin",
-    "size": 2575696,
-    "sha256": "478081e1b5854ee453ae069bee10e09ae193a559aae3223c023f1250b6ff0b63"
+    "version": 39,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d54-p39/leds.bin",
+    "size": 2822512,
+    "sha256": "4126779e0d4e703afa24273341b49c567732ed3db6b2ab36f4de9195897f0feb"
   }
 }
