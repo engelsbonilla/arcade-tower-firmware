@@ -1,0 +1,17 @@
+{
+  "release": "r-d55-p40",
+  "date": "2026-12-17",
+  "notes": "Vault: ten different stages (new: Echo, Signal, Trace, Sneak, Sync), harder Bridge, better Cipher. Screensavers save properly. The knob ring lights up.",
+  "dial146": {
+    "version": 55,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d55-p40/dial146.bin",
+    "size": 1929456,
+    "sha256": "f148827e656b0b24293bdfd55e914cf09f36fcab79f8a144cd22c5348b37ad19"
+  },
+  "leds": {
+    "version": 40,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d55-p40/leds.bin",
+    "size": 2844016,
+    "sha256": "b3a0b9f0a1d8b7d9b13425978e4d67028737715664fa062b3c2ba47e19205a53"
+  }
+}
