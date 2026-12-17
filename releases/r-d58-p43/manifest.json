@@ -1,0 +1,17 @@
+{
+  "release": "r-d58-p43",
+  "date": "2026-12-17",
+  "notes": "Vault Bridge is easier to read: the gap glows red, turn the piece until it is all white, then press.",
+  "dial146": {
+    "version": 58,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d58-p43/dial146.bin",
+    "size": 1931520,
+    "sha256": "266f45ed0d33724227dbc6b0c1339ba34feab3fd70b955bc0a216f61d9f532ee"
+  },
+  "leds": {
+    "version": 43,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d58-p43/leds.bin",
+    "size": 3067264,
+    "sha256": "07ce303916bccfa9fb812a07eb3279a159d0b026cc7d5fa80328263017ee2b75"
+  }
+}
