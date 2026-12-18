@@ -1,0 +1,17 @@
+{
+  "release": "r-d63-p48",
+  "date": "2026-12-18",
+  "notes": "Vault Bridge is a new puzzle: turn the pipes until the power reaches the top. Stacker celebrates each level. Hopper frog flashes white and green.",
+  "dial146": {
+    "version": 63,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d63-p48/dial146.bin",
+    "size": 1932016,
+    "sha256": "085039c59ddd39b442726b168fbea8513ae1bcd1319b0d619dbef112b925ed20"
+  },
+  "leds": {
+    "version": 48,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d63-p48/leds.bin",
+    "size": 3220032,
+    "sha256": "5f329d0497e369dc823380210c3ca844620feec7ac6221b16afaec0437ac332a"
+  }
+}
