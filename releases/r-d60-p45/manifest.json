@@ -1,0 +1,17 @@
+{
+  "release": "r-d60-p45",
+  "date": "2026-12-18",
+  "notes": "Vault Bridge: drag the piece with your finger again, turn it with the knob, line it up with the blinking ends. Mazes now reach the right edge.",
+  "dial146": {
+    "version": 60,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/dial146.bin",
+    "size": 1931520,
+    "sha256": "f42a29a9df618f05fd038a09cf83e1c9d692830cc0bb58577b3bd04816292edd"
+  },
+  "leds": {
+    "version": 45,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/leds.bin",
+    "size": 3067904,
+    "sha256": "0b0b628d5d8ab6f5b65dd5028267546cf3086d85e168e9d12b4dd16da1f2f7a6"
+  }
+}

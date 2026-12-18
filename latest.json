@@ -1,17 +1,17 @@
 {
-  "release": "r-d59-p44",
-  "date": "2026-12-17",
-  "notes": "Vault Bridge is clearer: fill the blinking red gap by turning the orange piece until it is all green, then press.",
+  "release": "r-d60-p45",
+  "date": "2026-12-18",
+  "notes": "Vault Bridge: drag the piece with your finger again, turn it with the knob, line it up with the blinking ends. Mazes now reach the right edge.",
   "dial146": {
-    "version": 59,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/dial146.bin",
+    "version": 60,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/dial146.bin",
     "size": 1931520,
-    "sha256": "107706212a439287ad6bbc10b48830f87338f3e4b00e69f1987b0723fd124462"
+    "sha256": "f42a29a9df618f05fd038a09cf83e1c9d692830cc0bb58577b3bd04816292edd"
   },
   "leds": {
-    "version": 44,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/leds.bin",
-    "size": 3067328,
-    "sha256": "986d3696c0a102bc9967af3b4a27e470170a922a109b79db4e9693b2f1be6347"
+    "version": 45,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/leds.bin",
+    "size": 3067904,
+    "sha256": "0b0b628d5d8ab6f5b65dd5028267546cf3086d85e168e9d12b4dd16da1f2f7a6"
   }
 }
