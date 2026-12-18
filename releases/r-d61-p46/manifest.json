@@ -1,0 +1,17 @@
+{
+  "release": "r-d61-p46",
+  "date": "2026-12-18",
+  "notes": "Stacker now has 10 levels. Level calls in Vault and Hopper, white frog in Hopper, 4 rings in Ring Lock, menu clicks, a power-on show, bigger scores, longer names, and Game Over goes back to the menu.",
+  "dial146": {
+    "version": 61,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d61-p46/dial146.bin",
+    "size": 1932016,
+    "sha256": "0e3f3f988bbbd28258423fef575603aa18c177c4c9736f625e748063de8133a6"
+  },
+  "leds": {
+    "version": 46,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d61-p46/leds.bin",
+    "size": 3220000,
+    "sha256": "3b9e123b6e129e108c900bcfce837003f3bc4a332b35eed4025ae4889563838c"
+  }
+}

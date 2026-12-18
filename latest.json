@@ -1,17 +1,17 @@
 {
-  "release": "r-d60-p45",
+  "release": "r-d61-p46",
   "date": "2026-12-18",
-  "notes": "Vault Bridge: drag the piece with your finger again, turn it with the knob, line it up with the blinking ends. Mazes now reach the right edge.",
+  "notes": "Stacker now has 10 levels. Level calls in Vault and Hopper, white frog in Hopper, 4 rings in Ring Lock, menu clicks, a power-on show, bigger scores, longer names, and Game Over goes back to the menu.",
   "dial146": {
-    "version": 60,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/dial146.bin",
-    "size": 1931520,
-    "sha256": "f42a29a9df618f05fd038a09cf83e1c9d692830cc0bb58577b3bd04816292edd"
+    "version": 61,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d61-p46/dial146.bin",
+    "size": 1932016,
+    "sha256": "0e3f3f988bbbd28258423fef575603aa18c177c4c9736f625e748063de8133a6"
   },
   "leds": {
-    "version": 45,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d60-p45/leds.bin",
-    "size": 3067904,
-    "sha256": "0b0b628d5d8ab6f5b65dd5028267546cf3086d85e168e9d12b4dd16da1f2f7a6"
+    "version": 46,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d61-p46/leds.bin",
+    "size": 3220000,
+    "sha256": "3b9e123b6e129e108c900bcfce837003f3bc4a332b35eed4025ae4889563838c"
   }
 }
