@@ -1,17 +1,17 @@
 {
-  "release": "r-d58-p43",
+  "release": "r-d59-p44",
   "date": "2026-12-17",
-  "notes": "Vault Bridge is easier to read: the gap glows red, turn the piece until it is all white, then press.",
+  "notes": "Vault Bridge is clearer: fill the blinking red gap by turning the orange piece until it is all green, then press.",
   "dial146": {
-    "version": 58,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d58-p43/dial146.bin",
+    "version": 59,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/dial146.bin",
     "size": 1931520,
-    "sha256": "266f45ed0d33724227dbc6b0c1339ba34feab3fd70b955bc0a216f61d9f532ee"
+    "sha256": "107706212a439287ad6bbc10b48830f87338f3e4b00e69f1987b0723fd124462"
   },
   "leds": {
-    "version": 43,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d58-p43/leds.bin",
-    "size": 3067264,
-    "sha256": "07ce303916bccfa9fb812a07eb3279a159d0b026cc7d5fa80328263017ee2b75"
+    "version": 44,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/leds.bin",
+    "size": 3067328,
+    "sha256": "986d3696c0a102bc9967af3b4a27e470170a922a109b79db4e9693b2f1be6347"
   }
 }

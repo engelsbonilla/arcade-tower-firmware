@@ -1,0 +1,17 @@
+{
+  "release": "r-d59-p44",
+  "date": "2026-12-17",
+  "notes": "Vault Bridge is clearer: fill the blinking red gap by turning the orange piece until it is all green, then press.",
+  "dial146": {
+    "version": 59,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/dial146.bin",
+    "size": 1931520,
+    "sha256": "107706212a439287ad6bbc10b48830f87338f3e4b00e69f1987b0723fd124462"
+  },
+  "leds": {
+    "version": 44,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d59-p44/leds.bin",
+    "size": 3067328,
+    "sha256": "986d3696c0a102bc9967af3b4a27e470170a922a109b79db4e9693b2f1be6347"
+  }
+}
