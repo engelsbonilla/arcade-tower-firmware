@@ -1,0 +1,17 @@
+{
+  "release": "r-d64-p49",
+  "date": "2026-12-18",
+  "notes": "Vault Bridge: drag on the screen to move, turn the knob to rotate, and every solved board celebrates.",
+  "dial146": {
+    "version": 64,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/dial146.bin",
+    "size": 1932016,
+    "sha256": "400a0bf8ff7d912eb678984c47154337aa99a05cc448c8a933ee0ecc8cf95e02"
+  },
+  "leds": {
+    "version": 49,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/leds.bin",
+    "size": 3220416,
+    "sha256": "38ee1d942462480ddb5343430814487b9a47bb87d75a95bdc4d00dd6faba14e7"
+  }
+}

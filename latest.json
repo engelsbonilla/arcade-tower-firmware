@@ -1,17 +1,17 @@
 {
-  "release": "r-d63-p48",
+  "release": "r-d64-p49",
   "date": "2026-12-18",
-  "notes": "Vault Bridge is a new puzzle: turn the pipes until the power reaches the top. Stacker celebrates each level. Hopper frog flashes white and green.",
+  "notes": "Vault Bridge: drag on the screen to move, turn the knob to rotate, and every solved board celebrates.",
   "dial146": {
-    "version": 63,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d63-p48/dial146.bin",
+    "version": 64,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/dial146.bin",
     "size": 1932016,
-    "sha256": "085039c59ddd39b442726b168fbea8513ae1bcd1319b0d619dbef112b925ed20"
+    "sha256": "400a0bf8ff7d912eb678984c47154337aa99a05cc448c8a933ee0ecc8cf95e02"
   },
   "leds": {
-    "version": 48,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d63-p48/leds.bin",
-    "size": 3220032,
-    "sha256": "5f329d0497e369dc823380210c3ca844620feec7ac6221b16afaec0437ac332a"
+    "version": 49,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/leds.bin",
+    "size": 3220416,
+    "sha256": "38ee1d942462480ddb5343430814487b9a47bb87d75a95bdc4d00dd6faba14e7"
   }
 }
