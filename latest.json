@@ -1,17 +1,17 @@
 {
-  "release": "r-d64-p49",
+  "release": "r-d65-p50",
   "date": "2026-12-18",
-  "notes": "Vault Bridge: drag on the screen to move, turn the knob to rotate, and every solved board celebrates.",
+  "notes": "New game DD replaces Starfall. Every victory now plays the Vault boom. Stacker flashes the stack, then the tower. Touch reminder voice in Stacker and Hopper.",
   "dial146": {
-    "version": 64,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/dial146.bin",
-    "size": 1932016,
-    "sha256": "400a0bf8ff7d912eb678984c47154337aa99a05cc448c8a933ee0ecc8cf95e02"
+    "version": 65,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/dial146.bin",
+    "size": 1932064,
+    "sha256": "484cd212bd107ed7f6eed9d7d7b2857504145dddf5ea45d47701598696493d3b"
   },
   "leds": {
-    "version": 49,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d64-p49/leds.bin",
-    "size": 3220416,
-    "sha256": "38ee1d942462480ddb5343430814487b9a47bb87d75a95bdc4d00dd6faba14e7"
+    "version": 50,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/leds.bin",
+    "size": 2801152,
+    "sha256": "e17164f4a7ec96fe16d41d94047a933b39cfed8a432212350b9f03d511a40b65"
   }
 }

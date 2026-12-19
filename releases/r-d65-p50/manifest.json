@@ -1,0 +1,17 @@
+{
+  "release": "r-d65-p50",
+  "date": "2026-12-18",
+  "notes": "New game DD replaces Starfall. Every victory now plays the Vault boom. Stacker flashes the stack, then the tower. Touch reminder voice in Stacker and Hopper.",
+  "dial146": {
+    "version": 65,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/dial146.bin",
+    "size": 1932064,
+    "sha256": "484cd212bd107ed7f6eed9d7d7b2857504145dddf5ea45d47701598696493d3b"
+  },
+  "leds": {
+    "version": 50,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/leds.bin",
+    "size": 2801152,
+    "sha256": "e17164f4a7ec96fe16d41d94047a933b39cfed8a432212350b9f03d511a40b65"
+  }
+}
