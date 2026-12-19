@@ -1,0 +1,17 @@
+{
+  "release": "r-d70-p55",
+  "date": "2026-12-19",
+  "notes": "DD: black road, rainbow maze of long lanes that zigzags you left and right, rainbow wave that changes direction.",
+  "dial146": {
+    "version": 70,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d70-p55/dial146.bin",
+    "size": 1938208,
+    "sha256": "c19cdfc95f898dae0310907b8c74bbd38442dc36222a1e6733c0957f75590978"
+  },
+  "leds": {
+    "version": 55,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d70-p55/leds.bin",
+    "size": 3060976,
+    "sha256": "05ead2ed3899b2c9475e31a959db6a4d2069611ce8313304cd03ea917d95b369"
+  }
+}
