@@ -1,0 +1,17 @@
+{
+  "release": "r-d67-p52",
+  "date": "2026-12-18",
+  "notes": "DD rebuilt: rainbow road with lanes and traffic, rarer radio blasts with a big rainbow explosion.",
+  "dial146": {
+    "version": 67,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d67-p52/dial146.bin",
+    "size": 1938112,
+    "sha256": "fc1fd4bde5eeb530e394b05243a36745f58cf64df04d0576c7f4f7dde0dfcdbe"
+  },
+  "leds": {
+    "version": 52,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d67-p52/leds.bin",
+    "size": 2841760,
+    "sha256": "660d2216b1347d417212f63e1115e380d908d5ba95ae31f00bef4407f5b24a19"
+  }
+}
