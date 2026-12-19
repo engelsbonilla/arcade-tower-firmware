@@ -1,17 +1,17 @@
 {
-  "release": "r-d65-p50",
+  "release": "r-d66-p51",
   "date": "2026-12-18",
-  "notes": "New game DD replaces Starfall. Every victory now plays the Vault boom. Stacker flashes the stack, then the tower. Touch reminder voice in Stacker and Hopper.",
+  "notes": "DD tweaks and new logo, sound levels, bigger high-score letters, reset high scores in Settings, spinning knob lights.",
   "dial146": {
-    "version": 65,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/dial146.bin",
-    "size": 1932064,
-    "sha256": "484cd212bd107ed7f6eed9d7d7b2857504145dddf5ea45d47701598696493d3b"
+    "version": 66,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d66-p51/dial146.bin",
+    "size": 1938112,
+    "sha256": "1d8d912f300d130315b6aef31ab818f28a7d498359663eab827c668a9c1a0b2e"
   },
   "leds": {
-    "version": 50,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d65-p50/leds.bin",
-    "size": 2801152,
-    "sha256": "e17164f4a7ec96fe16d41d94047a933b39cfed8a432212350b9f03d511a40b65"
+    "version": 51,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d66-p51/leds.bin",
+    "size": 2838096,
+    "sha256": "ca92678f46161529c92569f04d5d86e21bd5071855a6a47f7532a424b1920d3e"
   }
 }

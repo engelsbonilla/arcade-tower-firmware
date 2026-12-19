@@ -1,0 +1,17 @@
+{
+  "release": "r-d66-p51",
+  "date": "2026-12-18",
+  "notes": "DD tweaks and new logo, sound levels, bigger high-score letters, reset high scores in Settings, spinning knob lights.",
+  "dial146": {
+    "version": 66,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d66-p51/dial146.bin",
+    "size": 1938112,
+    "sha256": "1d8d912f300d130315b6aef31ab818f28a7d498359663eab827c668a9c1a0b2e"
+  },
+  "leds": {
+    "version": 51,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d66-p51/leds.bin",
+    "size": 2838096,
+    "sha256": "ca92678f46161529c92569f04d5d86e21bd5071855a6a47f7532a424b1920d3e"
+  }
+}
