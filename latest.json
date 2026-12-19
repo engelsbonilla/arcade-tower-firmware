@@ -1,17 +1,17 @@
 {
-  "release": "r-d68-p53",
-  "date": "2026-12-18",
-  "notes": "DD: car higher, faster, trucks and more traffic; big DD logo on the menu.",
+  "release": "r-d69-p54",
+  "date": "2026-12-19",
+  "notes": "DD: rainbow gates to weave through instead of traffic, rainbow road, faster, new music. DD logo a bit smaller. Louder power-on boom.",
   "dial146": {
-    "version": 68,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d68-p53/dial146.bin",
-    "size": 1938176,
-    "sha256": "e123b74fe8d379559ed1be13386b63369a225eb8326932f3a2c6989f06582045"
+    "version": 69,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d69-p54/dial146.bin",
+    "size": 1938208,
+    "sha256": "e37ac9ad11a242dbb04984015b0a57e0fba493c9c4687373bff2de0aa29ff15c"
   },
   "leds": {
-    "version": 53,
-    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d68-p53/leds.bin",
-    "size": 2842240,
-    "sha256": "820b8a26f4324e01766d7e869036db71eeded663ef592e562a085124c70b6cd3"
+    "version": 54,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d69-p54/leds.bin",
+    "size": 3061200,
+    "sha256": "7ae540c2fe0adc59ece3a49e8049467cca6503ffe41cc433d97628759688c2d6"
   }
 }

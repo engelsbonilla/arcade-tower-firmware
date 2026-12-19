@@ -1,0 +1,17 @@
+{
+  "release": "r-d69-p54",
+  "date": "2026-12-19",
+  "notes": "DD: rainbow gates to weave through instead of traffic, rainbow road, faster, new music. DD logo a bit smaller. Louder power-on boom.",
+  "dial146": {
+    "version": 69,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d69-p54/dial146.bin",
+    "size": 1938208,
+    "sha256": "e37ac9ad11a242dbb04984015b0a57e0fba493c9c4687373bff2de0aa29ff15c"
+  },
+  "leds": {
+    "version": 54,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d69-p54/leds.bin",
+    "size": 3061200,
+    "sha256": "7ae540c2fe0adc59ece3a49e8049467cca6503ffe41cc433d97628759688c2d6"
+  }
+}
