@@ -1,0 +1,17 @@
+{
+  "release": "r-d72-p57",
+  "date": "2026-12-19",
+  "notes": "DD: long vertical rainbow pillars in two lanes to weave through, color bands fading down them.",
+  "dial146": {
+    "version": 72,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d72-p57/dial146.bin",
+    "size": 1938752,
+    "sha256": "cacfd96a61688b3310ddb07296d46f6f5d0063caa95f87c47cea2cbfc2163414"
+  },
+  "leds": {
+    "version": 57,
+    "url": "https://engelsbonilla.github.io/arcade-tower-firmware/releases/r-d72-p57/leds.bin",
+    "size": 3060576,
+    "sha256": "110bbcfc8252598727db5614131aec9d7615e662af9148255a543d86b8d5d8bd"
+  }
+}
